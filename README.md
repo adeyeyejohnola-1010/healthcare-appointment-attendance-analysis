@@ -1,4 +1,5 @@
 # healthcare-appointment-attendance-analysis
+## overview
 An end-to-end healthcare appointment analysis project using Excel and Power BI to identify factors influencing missed appointments, evaluate attendance patterns, and provide data-driven recommendations to improve patient attendance.
 
 <img width="974" height="544" alt="adeyeye healthcare" src="https://github.com/user-attachments/assets/55f37444-9499-4b20-83b3-08c17b48cc81" />
@@ -37,8 +38,6 @@ Identify the weekdays with the highest appointment no-show rates.
 
 Examine the relationship between SMS reminders and patient attendance.
 
-Investigate whether recorded medical conditions are associated with missed appointments.
-
 Assess whether the number of days between scheduling and an appointment is associated with no-shows.
 
 Provide recommendations that could help healthcare providers improve attendance and manage appointments more effectively.
@@ -46,9 +45,13 @@ Provide recommendations that could help healthcare providers improve attendance 
 
 ## Data Cleaning & Transformation:
 Before analyzing the data , I cleaned and prepared the dataset to ensure accurate metrics and clear reporting:
+
 Fixed Column Names: Standardized column names so they are easy to read and reference during modeling 
+
 Corrected Negative Ages: Removed an invalid record where a patient's age was listed as -1.
+
 Fixed Handled Dates: Converted both ScheduledDay and AppointmentDay into clean date formats (removing timestamp clutter where necessary) so I could accurately calculate some metrics.
+
 Normalized Binary Flags: Converted columns like SMS_received, Hypertension, Diabetes, and Scholarship into standard numbers (1 for Yes, 0 for No) so they work seamlessly in calculations.
 
 ## created new measures and column:
@@ -56,16 +59,24 @@ I created new calculated columns and measure in the dataset to allow for better 
 
 ## measures:
 SMS Reminder Rate
+
 No-Show Rate %
+
 Attendance Rate %
+
 No-Show Appointments
+
 Completed Appointments
 
 ## columns:
 Appointment Weekday: Extracts the day of the week (e.g., Monday, Tuesday) from the appointment date.
+
 Weekday Sort: Generates a numerical day order (1 for Monday through 6 for Saturday) to keep charts sorted chronologically instead of alphabetically.
+
 Lead Time Days: Calculates the exact number of days between when the appointment was booked and the actual appointment date.
+
 Age Group: Groups patient ages into clear demographic categories.
+
 Lead Time Group: Categorizes booking wait times into actionable time windows.
 
 
@@ -91,6 +102,8 @@ I observed that patients aged 13 to 24 recorded the highest no-show rate at 25.6
 
 
 ## Attendance by SMS Reminder Status
+<img width="395" height="193" alt="adeyeye healthcare 3" src="https://github.com/user-attachments/assets/e5267f5e-f3de-4665-975a-594ff5a829bb" />
+
 
 In analysis insight
 
@@ -101,6 +114,7 @@ This indicates that receiving an SMS was not associated with higher attendance i
 
 
 ## Attendance Rate by booking Lead Time 
+<img width="293" height="178" alt="adeyeye healthcare 5" src="https://github.com/user-attachments/assets/bd6b022d-b5aa-4ce0-bb68-730960462f63" />
 
 In analysis insight:
 I found that same-day appointments had the highest attendance rate at 95.35%. Attendance declined as the time between scheduling and the appointment increased. Appointments booked 30 or more days in advance had the lowest attendance rate at 67.00%. This suggests that patients may be more likely to forget or miss appointments scheduled far in advance.
@@ -117,6 +131,8 @@ I observed that Saturday recorded the highest no-show rate at 23.08%, followed b
 
 
 ## No-Show Appointments by Gender
+<img width="213" height="192" alt="adeyeye healthcare 4" src="https://github.com/user-attachments/assets/2a37a4ca-ba9a-4bb4-9fbe-ffffcf329b2e" />
+
 
 In analysis insight:
  Missed Appointments Are Nearly Even by Gender
