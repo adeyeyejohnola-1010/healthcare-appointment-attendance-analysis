@@ -1,4 +1,5 @@
 # healthcare-appointment-attendance-analysis
+
 ## overview
 An end-to-end healthcare appointment analysis project using Excel and Power BI to identify factors influencing missed appointments, evaluate attendance patterns, and provide data-driven recommendations to improve patient attendance.
 
@@ -150,3 +151,9 @@ I noticed that females accounted for 50.43% of the no-show appointments displaye
  3, sending reminders at different stages, especially for appointments booked several weeks ahead. A reminder shortly before the appointment, along with an option to confirm or reschedule, may help improve attendanc
 
 4, facility review how SMS reminders are assigned and whether patients receive them on time. It should also compare similar patients who receive and do not receive reminders to better understand their impact. 
+
+
+## Conclusion
+
+This project provided an opportunity to apply my data analysis skills to a real-world healthcare challenge. From data cleaning and preparation in Excel to data analysis and dashboard development in Power BI, I worked through the different stages of the analytical process to turn raw data into meaningful insights. The findings revealed patterns in patient attendance and highlighted areas where healthcare providers can improve appointment management and reduce missed visits. Overall, this project strengthened my practical experience in data analysis, data visualization, and communicating findings in a way that supports informed decision-making.
+
